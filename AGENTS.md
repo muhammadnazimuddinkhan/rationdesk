@@ -7,12 +7,17 @@ Write rules about HOW to work. Do not write features here: features go in specs.
 
 ## 1. About the project
 <!-- 2 or 3 lines: what is this app, and who uses it? -->
-Write here
+Ration Desk is a web app for a welfare center in Karachi.
+Volunteers use it to register families, manage ration stock,
+distribute monthly ration and view monthly reports.
 
 ## 2. Tech and folders
 <!-- Which tools? Which folder holds what? -->
 - Next.js (App Router) with TypeScript. Tests with Vitest.
-- Write here: what goes in app/, lib/, tests/ and specs/
+- Write here: app/ = Next.js App Router UI (pages, components)
+              lib/ = Pure business rules (ration-desk.ts, utils - no React/DB)
+              tests/ = Vitest test files for business rules
+              specs/ = Feature specifications and acceptance criteria
 
 ## 3. Commands
 - Install: `npm install`
@@ -22,27 +27,57 @@ Write here
 
 ## 4. How we work
 <!-- The order AI must follow. Example: read the spec first, one task at a time, stop after each task. -->
-- Write here
+- Read AGENTS.md, CLIENT-BRIEF.md and the feature's spec,
+plan and tasks before starting.
+Complete one task at a time.
+Write tests before writing feature code.
+Run tests after every task.
+Stop and ask if anything is unclear.
 
 ## 5. Code rules
 <!-- Example: keep business rules in lib/ only. Small functions. Simple names. -->
-- Write here
+- Use small functions with clear names.
+Write clean and readable TypeScript code.
+Keep business rules inside lib/.
+Do not add new libraries without asking.
+Do not change existing function names, inputs or outputs.
 
 ## 6. Testing rules
 <!-- Example: every rule in the spec has a test. Never delete or skip a test to make it pass. -->
-- Write here
+- Every acceptance criterion must have a test.
+Use rule IDs in test names, such as R18-a.
+Test normal cases, edge cases and invalid inputs.
+Run npm test after every task.
+All tests must pass before completing a feature.
+Never delete existing tests without permission.
+Never skip or disable tests to make them pass.
 
 ## 7. Git rules
 <!-- Example: one branch per feature. Never push straight to main. Commit message style. -->
-- Write here
+- Never commit directly to main.
+Create a separate branch for each feature.
+Commit after every completed task.
+Use pull requests to merge changes into main.
+Never merge a pull request before reviewing it.
 
 ## 8. Safety and data
 <!-- Example: made-up data only. Never show a full CNIC. Ask before installing a package or deleting a file. -->
-- Write here
+- Never display a full CNIC on the screen.
+Always mask CNIC information.
+Never commit passwords, API keys or secrets.
+Do not delete user data without permission.
+Do not use real family data for testing.
+Ask before performing risky actions.
 
 ## 9. A task is done when
 <!-- Your checklist. Example: tests pass, build passes, tasks.md ticked. -->
-- Write here
+- The task requirements are completed.
+All related tests pass.
+npm test passes.
+npm run build passes.
+The code follows AGENTS.md rules.
+The task is marked as completed in tasks.md.
+Changes are committed to the correct branch.
 
 ## 10. Function names (do not change)
 The lead's tests use these. They are written in `lib/ration-desk.ts`.
